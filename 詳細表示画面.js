@@ -31,7 +31,6 @@ function renderArrayToTable(arr) {
     const tr = document.createElement('tr');
 
     const tdEturan = document.createElement('td');
-    tdEturan.
     tr.appendChild(tdEturan);
     
     // 日付 (nanniti)
