@@ -1,0 +1,42 @@
+
+
+
+h1 {
+   text-align: center;
+   font: size 100px;
+   background-color: bisque;
+   width: 50%;  
+   margin: 0 auto;
+}
+
+
+.keep {
+  position: fixed;
+  top: 10px;  
+  right: 20px; 
+  width: 10em;
+  height:3em; 
+  font-size: 100%;
+}
+.return {
+  position: fixed;
+  top: 10px;  
+  left: 20px; 
+  width: 10em;
+  height:3em; 
+  font-size: 100%;
+  background-color: aqua;
+}
+h2 {
+  text-align: center;
+   font: size 100px;
+   width: 100%;  
+   margin: 0 auto;
+}
+.dai{
+   display: inline-block;
+   width: 80px;
+   margin-bottom: 20px
+}
+
+

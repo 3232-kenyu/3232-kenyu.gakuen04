@@ -1,18 +1,47 @@
-<!-- ここに HTML のコードを書きましょう。index.html というファイルの名前は変更しないでください -->
 <!DOCTYPE html>
 <html lang="ja">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>タイトル</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="ホーム画面.css" />
+
 </head>
 
 <body>
-  <h1>タイトル</h1>
-  <img src="./images/example.png" alt="あざらし">
-  <script src="script.js"></script>
+  <h1 id="title">委員会議事録 閲覧・作成アプリ</h1>
+  <h2>本アプリは各委員会の議事録を保存・作成し、<br> 誰でも委員会の活動を見ることが出来ます</br></h2>
+  <h1>各委員会</h1>
+<div class="box1">
+  <p id="huki" class="box" onclick="location.href='詳細表示画面.html?category=huki'">風紀</p>
+  <p id="yonnes" class="box" onclick="location.href='詳細表示画面.html?category=4S'">4s</p>
+</div>
+
+<br>
+
+<div class="box2">
+  <p id="anzenn" class="box" onclick="location.href='詳細表示画面.html?category=anzenn'">安全</p>
+  <p id="hokenn" class="box" onclick="location.href='詳細表示画面.html?category=hokenn'">保健</p>
+</div>
+
+<br>
+
+<div class="box3">
+  <p id="shakou" class="box" onclick="location.href='詳細表示画面.html?category=shakou'">社会貢献</p>
+  <p id="kikaku" class="box" onclick="location.href='詳細表示画面.html?category=kikaku'">企画</p>
+</div>
+
+<br>
+
+<div class="box4">
+  <p id="danki" class="box" onclick="location.href='詳細表示画面.html?category=danki'">団規応援</p>
+  <p id="kyouiku" class="box" onclick="location.href='詳細表示画面.html?category=kyouiku'">教育</p>
+</div>
+
+
+ <script src="ホーム画面.js"></script>
+
 </body>
 
 </html>

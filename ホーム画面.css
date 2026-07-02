@@ -1,0 +1,47 @@
+
+#title{
+   text-align: center;
+   font: size 100px;
+   background-color: bisque;
+   width: 50%;  
+   margin: 0 auto;
+}
+
+h1{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+
+.box1{
+    display: flex;
+}
+
+.box2{
+    display: flex;
+}
+
+.box3{
+    display: flex;
+}
+
+.box4{
+    display: flex;
+}
+
+.box{
+    text-align: center;
+    font-size: 30px;
+    background-color: rgb(185, 235, 235);
+    margin: 0 auto;
+    width: 40%;
+    color: black;
+    transition:background-color 0.1s;
+}
+
+.box:hover{
+    background-color: rgb(147, 252, 35);
+}
+
+
